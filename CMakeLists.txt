@@ -34,6 +34,9 @@ find_package(catkin REQUIRED COMPONENTS
   pcl_ros
   nodelet
   pluginlib
+  tf2
+  tf2_ros
+  tf2_sensor_msgs
 )
 
 generate_dynamic_reconfigure_options(
@@ -80,7 +83,7 @@ endif (APR_FOUND)
 catkin_package(
   INCLUDE_DIRS src/include
   LIBRARIES ${PROJECT_NAME}_nodelet filter_nodelet custom_filter_nodelet
-  CATKIN_DEPENDS roscpp rospy std_msgs dynamic_reconfigure message_runtime nodelet pcl_ros
+  CATKIN_DEPENDS roscpp rospy std_msgs dynamic_reconfigure message_runtime nodelet pcl_ros tf2 tf2_ros tf2_sensor_msgs
 )
 
 #---------------------------------------------------------------------------------------
